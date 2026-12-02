@@ -141,10 +141,16 @@
       </thead>
       <tbody>
         <tr>
+          <td class="version">158</td>
+          <td>Stable</td>
+          <td class="date">Nov 17 2026</td>
+          <td><span class="badge badge-current">Current</span></td>
+        </tr>
+        <tr>
           <td class="version">157</td>
           <td>Stable</td>
           <td class="date">Nov 3 2026</td>
-          <td><span class="badge badge-current">Current</span></td>
+          <td><span class="badge badge-outdated">Outdated</span></td>
         </tr>
         <tr>
           <td class="version">156</td>
@@ -162,12 +168,6 @@
           <td class="version">154</td>
           <td>Stable</td>
           <td class="date">Sep 22 2026</td>
-          <td><span class="badge badge-outdated">Outdated</span></td>
-        </tr>
-        <tr>
-          <td class="version">153</td>
-          <td>Stable</td>
-          <td class="date">Sep 8 2026</td>
           <td><span class="badge badge-eol">EOL</span></td>
         </tr>
       </tbody>
@@ -189,10 +189,16 @@
       </thead>
       <tbody>
         <tr>
+          <td class="version">161</td>
+          <td>Stable</td>
+          <td class="date">Nov 24 2026</td>
+          <td><span class="badge badge-current">Current</span></td>
+        </tr>
+        <tr>
           <td class="version">160</td>
           <td>Stable</td>
           <td class="date">Nov 10 2026</td>
-          <td><span class="badge badge-current">Current</span></td>
+          <td><span class="badge badge-outdated">Outdated</span></td>
         </tr>
         <tr>
           <td class="version">159</td>
@@ -210,12 +216,6 @@
           <td class="version">157</td>
           <td>Stable</td>
           <td class="date">Sep 29 2026</td>
-          <td><span class="badge badge-outdated">Outdated</span></td>
-        </tr>
-        <tr>
-          <td class="version">156</td>
-          <td>Stable</td>
-          <td class="date">Sep 15 2026</td>
           <td><span class="badge badge-eol">EOL</span></td>
         </tr>
       </tbody>
@@ -260,8 +260,8 @@
     const warnEl = document.getElementById('br-warning');
     const warnMsg = document.getElementById('br-warn-msg');
 
-    const chromeCurrent = 157;
-    const firefoxCurrent = 160;
+    const chromeCurrent = 158;
+    const firefoxCurrent = 161;
 
     if (browser === 'Chrome' && !isNaN(major)) {
       if (major < chromeCurrent) {
